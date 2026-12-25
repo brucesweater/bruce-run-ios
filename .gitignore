@@ -1,0 +1,20 @@
+# Build output (Xcode and the tools' own builds) - made again by building
+build/
+DerivedData/
+*.xcarchive
+*.ipa
+*.dSYM/
+*.dSYM.zip
+
+# Xcode's per-person window and breakpoint state
+xcuserdata/
+*.xcuserstate
+
+# The raw downloads the model tools import from (Sketchfab, Poly Haven): 470 MB, downloadable again.
+# What the game uses is made from them and kept in BruceRun/ (the .scn models and their textures).
+Tools/downloads/
+
+# macOS and editors
+.DS_Store
+*.swp
+*~
