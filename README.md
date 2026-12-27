@@ -3,7 +3,7 @@
 An endless parkour runner for iPhone, starring me. You run over the rooftops of ten cities, jump, slide and grab power-ups, and doors
 in the middle of a run drop you into another city.
 
-- **Play it:** on the [App Store](https://apps.apple.com/us/app/id6827835863), or in the browser at [brucegao.org](https://brucegao.org/)
+- **Play it:** on the [App Store](https://apps.apple.com/us/app/id6827835863), or in the browser at [brucesweater.github.io/bruce-run](https://brucesweater.github.io/bruce-run/)
 - **Made with:** Swift, SceneKit and SwiftUI. No game engine and no outside packages.
 
 ![Three pictures of the game](Docs/game.jpg)
